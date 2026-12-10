@@ -27,7 +27,7 @@ namespace certificateelement_mucertify;
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 final class element extends \tool_certificate\element {
-    /** @var string[] */
+    /** @var \core_customfield\field_controller[]|null */
     private $fields = null;
 
     /**
